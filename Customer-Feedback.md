@@ -1,0 +1,9 @@
+# de Feedback de eerste keer
+
+Onze eerste reis naar de kinderen was zeer succesvol, we hebben ze met het paper prototype bezig gezien en ze begrepen het concept, ook leek het hen een gaaf concept.
+Ze kwamen met een paar gave ideeën zoals een minigame in het midden van het spel, je eigen naam kunnen kiezen en je eigen personage.
+Ook heeft Leslie het concept laten zien aan zijn 10-jarige schoonzusje, ook zij vond het een heel gaaf concept, Leslie heeft haar ook al een eerste concept laten spelen met een paar branch scenarios, ze begreep het en ze vond het heel gaaf
+
+## Feedback op het eerste werkbare concept
+
+De feedback die tot nu toe terug is gekomen is van Leslie zijn schoonzusje, ze vond het heel gaaf om te spelen, alleen vond ze de dialoog in één scherm nogal lastig dus die is aangepast zodat hij wel begrijpbaar is.
