@@ -1,2 +1,3 @@
 Welcome to the yougame.github.io wiki!
-This is the WIKI on our game, it is called you and it is a story in which you make the descisions, if you choose right you will get a good ending, if you make the bad ones......
+Dit is onze officiële WIKI pagina over onze game.
+De game heet: YOU!, deze naam is gekozen omdat jij het einde van de game bepaald door jouw keuzes.
