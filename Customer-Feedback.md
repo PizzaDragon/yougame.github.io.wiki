@@ -7,3 +7,4 @@ Ook heeft Leslie het concept laten zien aan zijn 10-jarige schoonzusje, ook zij 
 ## Feedback op het eerste werkbare concept
 
 De feedback die tot nu toe terug is gekomen is van Leslie zijn schoonzusje, ze vond het heel gaaf om te spelen, alleen vond ze de dialoog in één scherm nogal lastig dus die is aangepast zodat hij wel begrijpbaar is.
+Leslie en Calvin zijn ook weer terug gegaan naar de basisschool leerlingen, ze waren zeer enthousiast en waren ook echt aan het denken over de gevolgen wat uiteindelijk ons doel was. De feedback die ze hadden was dat sommige achtergronden niet goed waren dus die hebben we aangepast.
