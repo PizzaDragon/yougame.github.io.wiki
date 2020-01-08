@@ -8,3 +8,7 @@ Ook heeft Leslie het concept laten zien aan zijn 10-jarige schoonzusje, ook zij 
 
 De feedback die tot nu toe terug is gekomen, is van Leslie zijn schoonzusje. Ze vond het heel gaaf om te spelen, alleen vond ze de dialoog in één scherm nogal lastig dus die is aangepast zodat hij wel begrijpbaar is.
 Leslie en Calvin zijn ook weer terug gegaan naar de basisschoolleerlingen. Ze waren zeer enthousiast en waren ook echt aan het denken over de gevolgen, wat uiteindelijk ons doel was. De feedback die ze hadden, was dat sommige achtergronden niet goed waren dus die hebben we aangepast.
+
+## De toegepaste feedback
+
+Het idee om je personage een eigen naam te geven, hebben we toegepast. Een minigame in het spel is echter niet gelukt, evenals het kiezen van een personage. Het maken van twee scenario's waardoor je als jongen of meisje kan spelen, hebben we uiteindelijk geschrapt.
