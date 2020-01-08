@@ -1,4 +1,4 @@
-# De feedback de eerste keer
+## De feedback de eerste keer
 
 Onze eerste reis naar de kinderen was zeer succesvol. We hebben ze met het paper prototype bezig gezien en ze begrepen het concept. Ook leek het hen een gaaf concept.
 Ze kwamen met een paar gave ideeën zoals een minigame in het midden van het spel, je eigen naam kunnen kiezen en je eigen personage.
