@@ -4,4 +4,4 @@ We doen elke week op maandag een sprintplanning. Hierin nemen we drie kwartier t
 Dagelijks houden we stand-ups, waarin we bespreken wat er de dag ervoor gedaan is, wat er goed ging, wat er beter kon en wat we blijven doen. Ook bespreken we of de doelen die week haalbaar blijven en of we er aan kunnen toevoegen.
 
 
-De drie paden hebben we elk aan iemand toevertrouwd. Neo heeft het goede pad afgehandeld, Evan het neutrale en Leslie het slechte. Calvin heeft ervoor zorgt dat elk pad grafisch in orde was. 
+De drie paden hebben we elk aan iemand toevertrouwd. Neo heeft het goede pad afgehandeld, Evan het neutrale en Leslie het slechte. Calvin heeft ervoor zorgt dat elk pad grafisch in orde is. 
