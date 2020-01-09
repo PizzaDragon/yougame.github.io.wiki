@@ -11,4 +11,4 @@ Leslie en Calvin zijn ook weer terug gegaan naar de basisschoolleerlingen. Ze wa
 
 ## De toegepaste feedback
 
-Het idee om je personage een eigen naam te geven, hebben we toegepast. Een minigame in het spel is echter niet gelukt, evenals het kiezen van een personage. Het maken van twee scenario's waardoor je als jongen of meisje kan spelen, hebben we uiteindelijk geschrapt.
+Het idee om je personage een eigen naam te geven, hebben we toegepast. Een minigame in het spel is echter niet gedaan, met als reden dat een spel in een spel de bedoeling van het concept weghaalt. Het maken van twee scenario's waardoor je als jongen of meisje kan spelen hebben we uiteindelijk geschrapt, met als reden dat we de jongens de ervaring van een meisje laten zien omdat die dan zien wat zoiets doet met een meisje.
