@@ -1,0 +1,1 @@
+https://yuml.me/diagram/plain/class/e00b10dc.svg
