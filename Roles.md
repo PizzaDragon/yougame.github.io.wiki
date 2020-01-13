@@ -25,7 +25,7 @@ week 1: Leslie heeft in week twee het goede pad in schoolfeest gemaakt, ook is h
 
 week 2: In week twee heeft Leslie het slechte thuis scenario afgemaakt door samen met een klasgenote een snapchat gesprek te voeren, dat te screenshotten, de screenshots bewerken zodat de vormgeving gelijk is, gecontroleerd of de vormgeving klopt en de screenshots een doorlopend verhaal vormen en die in te voegen in het spel. Ook heeft hij de koppelingen tussen pagina's met verschillende keuzes gemaakt.
 
-week 3: Leslie heeft het neutrale pad tot het eind gemaakt, spellingfouten gecontroleerd, gelinkt naar de goede velden en de wiki geupdate
+week 3: Leslie heeft het slechte pad tot het eind gemaakt, spellingfouten gecontroleerd, gelinkt naar de goede velden en de wiki geupdate
 
 ## Neo, Verhaallijnen gemaakt, inhoud gegeven, verhaal
 
@@ -43,6 +43,6 @@ week 0: Calvin heeft in week 1 geholpen aan het paper prototype, ook heeft hij f
 
 week 1: Calvin heeft in week twee ervoor gezorgd dat het er verzorgd uitzag en dat de spacing goed zat binnen de eerste twee scenarios. Calvin heeft samen met Evan een delay(){} toegevoegd zodat als er op een knop wordt gedrukt niet meteen 20 pagina's worden overgeslagen
 
-week 2: Calvin heeft voor een consistente vormgeving in het thuisverhaal gezorgd en hij heeft Neo's paden gelinkt. 
+week 2: Calvin heeft voor een consistente vormgeving in het algemene verhaal gezorgd en hij heeft Neo's paden gelinkt. 
 
 week 3: Calvin heeft gezorgd voor algemene spacing en de paden van Neo goed gemaakt.
